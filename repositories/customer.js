@@ -14,8 +14,8 @@ const createCustomer = async (customerData) => {
 };
 
 const updateCustomer = async (id, customerData) => {
-  await Customer.findByIdAndUpdate(id, customerData);
-  return await Customer.findById(id);
+  return await Customer.findByIdAndUpdate(id, customerData, { new: true });
+  //  await Customer.findById(id);
 };
 
 const deleteCustomer = async (id) => {
